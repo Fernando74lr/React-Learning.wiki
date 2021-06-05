@@ -1,4 +1,4 @@
-# React commands I've used and what they do.
+# React commands and cheat sheet
 
 ### React Cheat sheet
   - [Simple React Cheat Sheet](https://devhints.io/react)
